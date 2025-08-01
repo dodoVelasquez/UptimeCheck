@@ -1,5 +1,7 @@
 # React + Vite
 
+[![UNLICENSE License](https://img.shields.io/badge/license-UNLICENSE-blue.svg)](https://choosealicense.com/licenses/unlicense/)
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
