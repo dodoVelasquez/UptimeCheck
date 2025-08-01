@@ -11,14 +11,12 @@ function App() {
   return (
     <div id="root">
       <Header />
-      <div className="app-content">
         <div className="container mt-4">
           <Activos />
           <div className="row mb-4">
             <button type="button" className="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#exampleModal"><b>AGREGAR MONITOR +</b> </button>
           </div>
           <Monitorizados />
-        </div>
       </div>
       <Footer />
     </div>
