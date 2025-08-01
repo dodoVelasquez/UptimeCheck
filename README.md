@@ -1,4 +1,4 @@
-# React + Vite
+# UptimeCheck
 
 [![UNLICENSE License](https://img.shields.io/badge/license-UNLICENSE-blue.svg)](https://choosealicense.com/licenses/unlicense/)
 
