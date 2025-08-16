@@ -1,0 +1,75 @@
+/* Estilos globales para aumentar el tamaño de fuente */
+* {
+    font-size: 1.1rem;
+    /* Aumenta el tamaño base de fuente en un 10% */
+}
+
+body {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* Ajustes específicos para elementos comunes */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-size: 1.2em;
+    /* Mantiene la proporción relativa de los títulos */
+}
+
+p,
+span,
+div,
+button,
+input,
+select,
+textarea {
+    font-size: 1.1rem;
+}
+
+/* Ajustes para botones */
+.btn {
+    font-size: 1.1rem !important;
+}
+
+/* Ajustes para formularios */
+.form-control,
+.form-select {
+    font-size: 1.1rem !important;
+}
+
+/* Ajustes para tablas */
+.table {
+    font-size: 1.1rem;
+}
+
+.table th,
+.table td {
+    font-size: 1.1rem;
+}
+
+/* Ajustes para navegación */
+.navbar,
+.nav-link {
+    font-size: 1.1rem;
+}
+
+/* Ajustes para modales */
+.modal-body,
+.modal-title {
+    font-size: 1.1rem;
+}
+
+/* Ajustes para alertas */
+.alert {
+    font-size: 1.1rem;
+}
+
+/* Ajustes para badges */
+.badge {
+    font-size: 0.9rem;
+    /* Mantiene un tamaño ligeramente menor para badges */
+}

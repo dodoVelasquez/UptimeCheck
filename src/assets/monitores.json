@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "nombre": "Poke API",
+        "direccion": "https://pokeapi.co/api/v2/pokemon/ditto",
+        "latido": "10",
+        "estado": "Activo"
+    },
+    {
+        "id": 2,
+        "nombre": "Fake Store",
+        "direccion": "https://api.escuelajs.co/api/v1/products",
+        "latido": "10",
+        "estado": "Inactivo"
+    }
+]
